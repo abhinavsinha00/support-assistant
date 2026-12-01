@@ -1,0 +1,7 @@
+,order_status,refunds,payments,product_information,account_support,technical_support
+order_status,25,0,0,5,0,0
+refunds,2,26,0,2,0,0
+payments,3,0,22,0,1,4
+product_information,2,0,0,28,0,0
+account_support,0,0,0,1,29,0
+technical_support,0,2,2,0,0,26

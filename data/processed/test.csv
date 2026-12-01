@@ -1,0 +1,181 @@
+query_id,user_query,intent,expected_response,group_id,split
+Q0016,Did the second box ship separately?,order_status,,orders-04,test
+Q0017,Only half the order arrived. Is another package coming?,order_status,,orders-04,test
+Q0018,Are the two items travelling in different boxes?,order_status,,orders-04,test
+Q0019,"Before I go, did the second box ship separately?",order_status,,orders-04,test
+Q0020,Only half the order arrived. Is another package coming? A quick answer would help.,order_status,,orders-04,test
+Q0021,It says delivered but I can't find the parcel.,order_status,,orders-05,test
+Q0022,There's a delivery confirmation and nothing outside.,order_status,,orders-05,test
+Q0023,Where should I look for an order marked delivered?,order_status,,orders-05,test
+Q0024,Could you help? there's a delivery confirmation and nothing outside.,order_status,,orders-05,test
+Q0025,Where should I look for an order marked delivered? I couldn't find the answer.,order_status,,orders-05,test
+Q0076,Is my replacement on its way?,order_status,,orders-16,test
+Q0077,Did the exchange parcel leave the warehouse?,order_status,,orders-16,test
+Q0078,I want to track the replacement you sent.,order_status,,orders-16,test
+Q0079,"Before I go, is my replacement on its way?",order_status,,orders-16,test
+Q0080,Did the exchange parcel leave the warehouse? Could you walk me through it?,order_status,,orders-16,test
+Q0086,Does an order marked processing have a ship date?,order_status,,orders-18,test
+Q0087,Processing for ages. When does it leave?,order_status,,orders-18,test
+Q0088,Has processing finished on the warehouse side?,order_status,,orders-18,test
+Q0089,Just checking. has processing finished on the warehouse side?,order_status,,orders-18,test
+Q0090,Does an order marked processing have a ship date? Can someone help me out?,order_status,,orders-18,test
+Q0116,Tracking says the parcel is going back to sender.,order_status,,orders-24,test
+Q0117,Why is the courier returning my box to you?,order_status,,orders-24,test
+Q0118,Will my delivery come back after a failed attempt?,order_status,,orders-24,test
+Q0119,Not sure who to ask. will my delivery come back after a failed attempt?,order_status,,orders-24,test
+Q0120,Tracking says the parcel is going back to sender. A quick answer would help.,order_status,,orders-24,test
+Q0141,Why does tracking say label created only?,order_status,,orders-29,test
+Q0142,Has the courier collected a box with a printed label?,order_status,,orders-29,test
+Q0143,A label exists but has my order actually shipped?,order_status,,orders-29,test
+Q0144,Could you help? has the courier collected a box with a printed label?,order_status,,orders-29,test
+Q0145,A label exists but has my order actually shipped? I'm not sure what to do next.,order_status,,orders-29,test
+Q0216,Where do I print a return label?,refunds,,refunds-04,test
+Q0217,Need a prepaid sticker for my return parcel.,refunds,,refunds-04,test
+Q0218,How do I get the label to send this back?,refunds,,refunds-04,test
+Q0219,Sorry if I missed it. need a prepaid sticker for my return parcel.,refunds,,refunds-04,test
+Q0220,How do I get the label to send this back? Any advice?,refunds,,refunds-04,test
+Q0246,I'd like an exchange instead of my money back.,refunds,,refunds-10,test
+Q0247,Can I swap this purchase for another size?,refunds,,refunds-10,test
+Q0248,I'd rather replace the item than take a refund.,refunds,,refunds-10,test
+Q0249,"Hey, can i swap this purchase for another size?",refunds,,refunds-10,test
+Q0250,I'd rather replace the item than take a refund. Just trying to understand.,refunds,,refunds-10,test
+Q0261,How do I start a return online?,refunds,,refunds-13,test
+Q0262,Which menu lets me send my purchase back?,refunds,,refunds-13,test
+Q0263,I'd like to open a return request.,refunds,,refunds-13,test
+Q0264,Just checking. which menu lets me send my purchase back?,refunds,,refunds-13,test
+Q0265,I'd like to open a return request. Anyone else had this happen?,refunds,,refunds-13,test
+Q0351,Could you refund a cancelled preorder?,refunds,,refunds-31,test
+Q0352,When will the deposit from my cancelled preorder come back?,refunds,,refunds-31,test
+Q0353,I cancelled before release and want my deposit back.,refunds,,refunds-31,test
+Q0354,Not sure who to ask. when will the deposit from my cancelled preorder come back?,refunds,,refunds-31,test
+Q0355,I cancelled before release and want my deposit back. Can someone help me out?,refunds,,refunds-31,test
+Q0361,Which accessories should go back with a return?,refunds,,refunds-33,test
+Q0362,Do I include the cable when sending it back?,refunds,,refunds-33,test
+Q0363,I can't find the booklet for the item I'm returning.,refunds,,refunds-33,test
+Q0364,I'm new here. which accessories should go back with a return?,refunds,,refunds-33,test
+Q0365,Do I include the cable when sending it back? Anyone else had this happen?,refunds,,refunds-33,test
+Q0366,Can I return something bought with a voucher?,refunds,,refunds-34,test
+Q0367,How does a refund work for a gift card purchase?,refunds,,refunds-34,test
+Q0368,Will my voucher be restored after a return?,refunds,,refunds-34,test
+Q0369,"Hey, how does a refund work for a gift card purchase?",refunds,,refunds-34,test
+Q0370,Will my voucher be restored after a return? Any advice?,refunds,,refunds-34,test
+Q0406,There are two pending entries for one payment.,payments,,payments-02,test
+Q0407,Did I just get charged twice?,payments,,payments-02,test
+Q0408,My bank app shows duplicate authorisations.,payments,,payments-02,test
+Q0409,Not sure who to ask. there are two pending entries for one payment.,payments,,payments-02,test
+Q0410,Did I just get charged twice? Could yuo walk me through it?,payments,,payments-02,test
+Q0421,Can I split the bill across two cards?,payments,,payments-05,test
+Q0422,Does checkout allow more than one payment method?,payments,,payments-05,test
+Q0423,Could part go on credit and part on debit?,payments,,payments-05,test
+Q0424,"Hey, can I split the bill across two cards?",payments,,payments-05,test
+Q0425,Does checkout allow more than one payment method? I'm not sure what to do next.,payments,,payments-05,test
+Q0491,My promo code didn't change the total.,payments,,payments-19,test
+Q0492,Why hasn't the checkout discount been applied?,payments,,payments-19,test
+Q0493,The amount due ignores my coupon.,payments,,payments-19,test
+Q0494,Could you help? the amount due ignores my coupon.,payments,,payments-19,test
+Q0495,My promo code didn't change the total. I'd appreciate a hand.,payments,,payments-19,test
+Q0506,When do you actually charge a preorder?,payments,,payments-22,test
+Q0507,Is the money taken now or when it ships?,payments,,payments-22,test
+Q0508,Does placing a preorder immediately debit the card?,payments,,payments-22,test
+Q0509,Quick question. does placing a preorder immediately debit the card?,payments,,payments-22,test
+Q0510,When do yuo actually charge a preorder? Could you walk me through it?,payments,,payments-22,test
+Q0511,Why was a small amount reserved on my card?,payments,,payments-23,test
+Q0512,I noticed a tiny verification charge.,payments,,payments-23,test
+Q0513,Is the test authorisation a real payment?,payments,,payments-23,test
+Q0514,Sorry if I missed it. why was a small amount reserved on my card?,payments,,payments-23,test
+Q0515,I noticed a tiny verification charge. Just trying to understand.,payments,,payments-23,test
+Q0566,I pressed pay and closed the tab. Was I billed?,payments,,payments-34,test
+Q0567,How can I tell if that last payment succeeded?,payments,,payments-34,test
+Q0568,Did my card get charged before I left checkout?,payments,,payments-34,test
+Q0569,Quick question. did my card get charged before i left checkout?,payments,,payments-34,test
+Q0570,I pressed pay and closed the tab. Was I billed? Can someone help me out?,payments,,payments-34,test
+Q0601,What are the dimensions of this stand?,product_information,,product-01,test
+Q0602,How much desk space does the product need?,product_information,,product-01,test
+Q0603,Can you give me the width and height?,product_information,,product-01,test
+Q0604,"Before I go, what are the dimensions of this stand?",product_information,,product-01,test
+Q0605,How much desk space does the product need? Thanks for your time.,product_information,,product-01,test
+Q0616,What colours does the cover come in?,product_information,,product-04,test
+Q0617,Are there colour options for the case?,product_information,,product-04,test
+Q0618,Is this model available in blue?,product_information,,product-04,test
+Q0619,One more thing. what colours does the cover come in?,product_information,,product-04,test
+Q0620,Are there colour options for the case? I couldn't find the answer.,product_information,,product-04,test
+Q0621,How heavy is the travel adapter?,product_information,,product-05,test
+Q0622,What's the product weight without packaging?,product_information,,product-05,test
+Q0623,Will this add much weight to my bag?,product_information,,product-05,test
+Q0624,Quick question. what's the product weight without packaging?,product_information,,product-05,test
+Q0625,Will this add much weight to my bag? Could you walk me through it?,product_information,,product-05,test
+Q0666,Is accidental damage covered by warranty?,product_information,Accidental damage and normal wear are excluded.,product-14,test
+Q0667,Would the guarantee cover a drop?,product_information,Accidental damage and normal wear are excluded.,product-14,test
+Q0668,What does the warranty exclude?,product_information,Accidental damage and normal wear are excluded.,product-14,test
+Q0669,Could you help? would the guarantee cover a drop?,product_information,Accidental damage and normal wear are excluded.,product-14,test
+Q0670,What does the warranty exclude? I couldn't find the answer.,product_information,Accidental damage and normal wear are excluded.,product-14,test
+Q0676,Can this charger handle both voltages?,product_information,,product-16,test
+Q0677,What input voltage range is supported?,product_information,,product-16,test
+Q0678,Is the adapter rated for international power supplies?,product_information,,product-16,test
+Q0679,One more thing. can this charger handle both voltages?,product_information,,product-16,test
+Q0680,What input voltage range is supported? Just trying to understand.,product_information,,product-16,test
+Q0701,Does the headset have a microphone?,product_information,,product-21,test
+Q0702,Can that set of headphones pick up my voice?,product_information,,product-21,test
+Q0703,Is a mic built into this model?,product_information,,product-21,test
+Q0704,NOT SURE WHO TO ASK. IS A MIC BUILT INTO THIS MODEL?,product_information,,product-21,test
+Q0705,Does the headset have a microphone? Thanks for your time.,product_information,,product-21,test
+Q0816,My reset link has expired.,account_support,,account-04,test
+Q0817,The password recovery email is too old.,account_support,,account-04,test
+Q0818,Can I get another link to reset my password?,account_support,,account-04,test
+Q0819,Not sure who to ask. the password recovery email is too old.,account_support,,account-04,test
+Q0820,Can I get another link to reset my password? Thanks for your time.,account_support,,account-04,test
+Q0826,Is my account locked after too many attempts?,account_support,,account-06,test
+Q0827,I guessed my password wrong and can't sign in now.,account_support,,account-06,test
+Q0828,How long will the login lock last?,account_support,,account-06,test
+Q0829,I'm new here. is my account locked after too many attempts?,account_support,,account-06,test
+Q0830,I guessed my password wrong and can't sign in now. A quick answer would help.,account_support,,account-06,test
+Q0881,How do I download my account data?,account_support,,account-17,test
+Q0882,Can I get a copy of the information in my profile?,account_support,,account-17,test
+Q0883,Where do I request my account records?,account_support,,account-17,test
+Q0884,"Hi there, where do I request my account records?",account_support,,account-17,test
+Q0885,How do I download my account data? I couldn't find the anser.,account_support,,account-17,test
+Q0896,Can I change my password while signed in?,account_support,,account-20,test
+Q0897,I know my current password but want a different one.,account_support,,account-20,test
+Q0898,Which account setting updates my password?,account_support,,account-20,test
+Q0899,"Before I go, which account setting updates my password?",account_support,,account-20,test
+Q0900,Can I change my password while signed in? Can someone help me out?,account_support,,account-20,test
+Q0971,Can I disable account notifications?,account_support,,account-35,test
+Q0972,I'd like to adjust the alerts sent by my profile.,account_support,,account-35,test
+Q0973,Where do I change my notification preferences?,account_support,,account-35,test
+Q0974,One more thing. where do I change my notification preferences?,account_support,,account-35,test
+Q0975,Can I disable account notifications? I'd appreciate a hand.,account_support,,account-35,test
+Q0991,How can I tell whether my email is verified?,account_support,,account-39,test
+Q0992,Is verification complete on my profile?,account_support,,account-39,test
+Q0993,Where does the account show confirmation status?,account_support,,account-39,test
+Q0994,I'VE CHECKED THE HELP MENU. HOW CAN I TELL WHETHER MY EMAIL IS VERIFIED?,account_support,,account-39,test
+Q0995,Is verification complete on my profile? Just trying to understand.,account_support,,account-39,test
+Q1001,The checkout page is completely blank.,technical_support,Refresh the page and try a private browser window.,technical-01,test
+Q1002,I get a white screen when opening checkout.,technical_support,Refresh the page and try a private browser window.,technical-01,test
+Q1003,Nothing loads on the payment page in my browser.,technical_support,Refresh the page and try a private browser window.,technical-01,test
+Q1004,I'm new here. nothing loads on the payment page in my browser.,technical_support,Refresh the page and try a private browser window.,technical-01,test
+Q1005,The checkout page is completely blank. Could you walk me through it?,technical_support,Refresh the page and try a private browser window.,technical-01,test
+Q1066,The PDF receipt won't open in my browser.,technical_support,,technical-14,test
+Q1067,The download opens a blank PDF tab.,technical_support,,technical-14,test
+Q1068,How do I fix a receipt file that won't display?,technical_support,,technical-14,test
+Q1069,"Hey, the PDF receipt won't open in my browser.",technical_support,,technical-14,test
+Q1070,The download opens a blank PDF tab. I'm not sure what to do next.,technical_support,,technical-14,test
+Q1071,The password box won't let me type.,technical_support,,technical-15,test
+Q1072,My keyboard doesn't appear in the login field.,technical_support,,technical-15,test
+Q1073,The login form is frozen before I can enter anything.,technical_support,,technical-15,test
+Q1074,"Before I go, my keyboard doesn't appear in the login field.",technical_support,,technical-15,test
+Q1075,The login form is frozen before I can enter anything. Anyone else had this happen?,technical_support,,technical-15,test
+Q1106,The notification toggle won't stay switched on.,technical_support,,technical-22,test
+Q1107,I save the setting but the switch jumps back.,technical_support,,technical-22,test
+Q1108,Is there a bug with the app settings button?,technical_support,,technical-22,test
+Q1109,I've checked the help menu. is there a bug with the app settings button?,technical_support,,technical-22,test
+Q1110,The notification toggle won't stay switched on. Just trying to understnad.,technical_support,,technical-22,test
+Q1181,The support chat field sends an empty message.,technical_support,,technical-37,test
+Q1182,Typed text vanishes when I press send.,technical_support,,technical-37,test
+Q1183,The chat input clears itself before submitting.,technical_support,,technical-37,test
+Q1184,I'm new here. the chat input clears itself before submitting.,technical_support,,technical-37,test
+Q1185,The support chat field sends an empty message. Thnaks for yuor time.,technical_support,,technical-37,test
+Q1196,I found a reproducible display bug. Where do I report it?,technical_support,,technical-40,test
+Q1197,How do I share the steps for a website glitch?,technical_support,,technical-40,test
+Q1198,Can I send diagnostics for a broken page?,technical_support,,technical-40,test
+Q1199,Could you help? can i send diagnostics for a broken page?,technical_support,,technical-40,test
+Q1200,I found a reproducible display bug. Where do I report it? I couldn't find the answer.,technical_support,,technical-40,test

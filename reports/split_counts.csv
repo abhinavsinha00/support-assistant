@@ -1,0 +1,8 @@
+intent,test,train,validation,All
+account_support,30,140,30,200
+order_status,30,140,30,200
+payments,30,140,30,200
+product_information,30,140,30,200
+refunds,30,140,30,200
+technical_support,30,140,30,200
+All,180,840,180,1200

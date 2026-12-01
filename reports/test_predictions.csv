@@ -1,0 +1,181 @@
+query_id,user_query,intent,expected_response,group_id,split,predicted,score_type,score
+Q0016,Did the second box ship separately?,order_status,,orders-04,test,order_status,Probability,0.5070083141326904
+Q0017,Only half the order arrived. Is another package coming?,order_status,,orders-04,test,order_status,Probability,0.8342021703720093
+Q0018,Are the two items travelling in different boxes?,order_status,,orders-04,test,product_information,Probability,0.466488242149353
+Q0019,"Before I go, did the second box ship separately?",order_status,,orders-04,test,order_status,Probability,0.4489440619945526
+Q0020,Only half the order arrived. Is another package coming? A quick answer would help.,order_status,,orders-04,test,order_status,Probability,0.7087065577507019
+Q0021,It says delivered but I can't find the parcel.,order_status,,orders-05,test,order_status,Probability,0.9510193467140198
+Q0022,There's a delivery confirmation and nothing outside.,order_status,,orders-05,test,order_status,Probability,0.9094585180282593
+Q0023,Where should I look for an order marked delivered?,order_status,,orders-05,test,order_status,Probability,0.9067801833152771
+Q0024,Could you help? there's a delivery confirmation and nothing outside.,order_status,,orders-05,test,order_status,Probability,0.8657970428466797
+Q0025,Where should I look for an order marked delivered? I couldn't find the answer.,order_status,,orders-05,test,order_status,Probability,0.8644158840179443
+Q0076,Is my replacement on its way?,order_status,,orders-16,test,product_information,Probability,0.4178822636604309
+Q0077,Did the exchange parcel leave the warehouse?,order_status,,orders-16,test,order_status,Probability,0.9293645620346069
+Q0078,I want to track the replacement you sent.,order_status,,orders-16,test,product_information,Probability,0.2843911349773407
+Q0079,"Before I go, is my replacement on its way?",order_status,,orders-16,test,product_information,Probability,0.4285041093826294
+Q0080,Did the exchange parcel leave the warehouse? Could you walk me through it?,order_status,,orders-16,test,order_status,Probability,0.8520129919052124
+Q0086,Does an order marked processing have a ship date?,order_status,,orders-18,test,order_status,Probability,0.5834895372390747
+Q0087,Processing for ages. When does it leave?,order_status,,orders-18,test,product_information,Probability,0.22677242755889893
+Q0088,Has processing finished on the warehouse side?,order_status,,orders-18,test,order_status,Probability,0.2885640859603882
+Q0089,Just checking. has processing finished on the warehouse side?,order_status,,orders-18,test,order_status,Probability,0.28981953859329224
+Q0090,Does an order marked processing have a ship date? Can someone help me out?,order_status,,orders-18,test,order_status,Probability,0.4948040544986725
+Q0116,Tracking says the parcel is going back to sender.,order_status,,orders-24,test,order_status,Probability,0.9378724694252014
+Q0117,Why is the courier returning my box to you?,order_status,,orders-24,test,order_status,Probability,0.559996485710144
+Q0118,Will my delivery come back after a failed attempt?,order_status,,orders-24,test,order_status,Probability,0.8600372672080994
+Q0119,Not sure who to ask. will my delivery come back after a failed attempt?,order_status,,orders-24,test,order_status,Probability,0.7824284434318542
+Q0120,Tracking says the parcel is going back to sender. A quick answer would help.,order_status,,orders-24,test,order_status,Probability,0.8897998929023743
+Q0141,Why does tracking say label created only?,order_status,,orders-29,test,order_status,Probability,0.5310482978820801
+Q0142,Has the courier collected a box with a printed label?,order_status,,orders-29,test,order_status,Probability,0.8052494525909424
+Q0143,A label exists but has my order actually shipped?,order_status,,orders-29,test,order_status,Probability,0.931644082069397
+Q0144,Could you help? has the courier collected a box with a printed label?,order_status,,orders-29,test,order_status,Probability,0.7284070253372192
+Q0145,A label exists but has my order actually shipped? I'm not sure what to do next.,order_status,,orders-29,test,order_status,Probability,0.8681542277336121
+Q0216,Where do I print a return label?,refunds,,refunds-04,test,refunds,Probability,0.9647469520568848
+Q0217,Need a prepaid sticker for my return parcel.,refunds,,refunds-04,test,refunds,Probability,0.9102658629417419
+Q0218,How do I get the label to send this back?,refunds,,refunds-04,test,refunds,Probability,0.9297397136688232
+Q0219,Sorry if I missed it. need a prepaid sticker for my return parcel.,refunds,,refunds-04,test,refunds,Probability,0.841343879699707
+Q0220,How do I get the label to send this back? Any advice?,refunds,,refunds-04,test,refunds,Probability,0.864782989025116
+Q0246,I'd like an exchange instead of my money back.,refunds,,refunds-10,test,refunds,Probability,0.7089483141899109
+Q0247,Can I swap this purchase for another size?,refunds,,refunds-10,test,product_information,Probability,0.28950244188308716
+Q0248,I'd rather replace the item than take a refund.,refunds,,refunds-10,test,refunds,Probability,0.9037523865699768
+Q0249,"Hey, can i swap this purchase for another size?",refunds,,refunds-10,test,product_information,Probability,0.2949020564556122
+Q0250,I'd rather replace the item than take a refund. Just trying to understand.,refunds,,refunds-10,test,refunds,Probability,0.8608385920524597
+Q0261,How do I start a return online?,refunds,,refunds-13,test,refunds,Probability,0.9667900204658508
+Q0262,Which menu lets me send my purchase back?,refunds,,refunds-13,test,refunds,Probability,0.8105533719062805
+Q0263,I'd like to open a return request.,refunds,,refunds-13,test,refunds,Probability,0.9740946292877197
+Q0264,Just checking. which menu lets me send my purchase back?,refunds,,refunds-13,test,refunds,Probability,0.7252219915390015
+Q0265,I'd like to open a return request. Anyone else had this happen?,refunds,,refunds-13,test,refunds,Probability,0.8458933234214783
+Q0351,Could you refund a cancelled preorder?,refunds,,refunds-31,test,refunds,Probability,0.8532867431640625
+Q0352,When will the deposit from my cancelled preorder come back?,refunds,,refunds-31,test,order_status,Probability,0.5926794409751892
+Q0353,I cancelled before release and want my deposit back.,refunds,,refunds-31,test,refunds,Probability,0.7521765828132629
+Q0354,Not sure who to ask. when will the deposit from my cancelled preorder come back?,refunds,,refunds-31,test,order_status,Probability,0.5070350170135498
+Q0355,I cancelled before release and want my deposit back. Can someone help me out?,refunds,,refunds-31,test,refunds,Probability,0.5547820925712585
+Q0361,Which accessories should go back with a return?,refunds,,refunds-33,test,refunds,Probability,0.9752346873283386
+Q0362,Do I include the cable when sending it back?,refunds,,refunds-33,test,refunds,Probability,0.583391547203064
+Q0363,I can't find the booklet for the item I'm returning.,refunds,,refunds-33,test,refunds,Probability,0.872800886631012
+Q0364,I'm new here. which accessories should go back with a return?,refunds,,refunds-33,test,refunds,Probability,0.9447197914123535
+Q0365,Do I include the cable when sending it back? Anyone else had this happen?,refunds,,refunds-33,test,refunds,Probability,0.42444929480552673
+Q0366,Can I return something bought with a voucher?,refunds,,refunds-34,test,refunds,Probability,0.9042916297912598
+Q0367,How does a refund work for a gift card purchase?,refunds,,refunds-34,test,refunds,Probability,0.48734501004219055
+Q0368,Will my voucher be restored after a return?,refunds,,refunds-34,test,refunds,Probability,0.6972547173500061
+Q0369,"Hey, how does a refund work for a gift card purchase?",refunds,,refunds-34,test,refunds,Probability,0.4727952182292938
+Q0370,Will my voucher be restored after a return? Any advice?,refunds,,refunds-34,test,refunds,Probability,0.6425372362136841
+Q0406,There are two pending entries for one payment.,payments,,payments-02,test,payments,Probability,0.7898684144020081
+Q0407,Did I just get charged twice?,payments,,payments-02,test,payments,Probability,0.3399100601673126
+Q0408,My bank app shows duplicate authorisations.,payments,,payments-02,test,technical_support,Probability,0.45260077714920044
+Q0409,Not sure who to ask. there are two pending entries for one payment.,payments,,payments-02,test,payments,Probability,0.7455865740776062
+Q0410,Did I just get charged twice? Could yuo walk me through it?,payments,,payments-02,test,payments,Probability,0.2611185312271118
+Q0421,Can I split the bill across two cards?,payments,,payments-05,test,payments,Probability,0.4017350673675537
+Q0422,Does checkout allow more than one payment method?,payments,,payments-05,test,payments,Probability,0.8931816816329956
+Q0423,Could part go on credit and part on debit?,payments,,payments-05,test,payments,Probability,0.5336531400680542
+Q0424,"Hey, can I split the bill across two cards?",payments,,payments-05,test,payments,Probability,0.3725489377975464
+Q0425,Does checkout allow more than one payment method? I'm not sure what to do next.,payments,,payments-05,test,payments,Probability,0.8452140092849731
+Q0491,My promo code didn't change the total.,payments,,payments-19,test,payments,Probability,0.39731505513191223
+Q0492,Why hasn't the checkout discount been applied?,payments,,payments-19,test,technical_support,Probability,0.3580999970436096
+Q0493,The amount due ignores my coupon.,payments,,payments-19,test,technical_support,Probability,0.3617217540740967
+Q0494,Could you help? the amount due ignores my coupon.,payments,,payments-19,test,technical_support,Probability,0.2739483118057251
+Q0495,My promo code didn't change the total. I'd appreciate a hand.,payments,,payments-19,test,account_support,Probability,0.39963197708129883
+Q0506,When do you actually charge a preorder?,payments,,payments-22,test,order_status,Probability,0.4156617224216461
+Q0507,Is the money taken now or when it ships?,payments,,payments-22,test,order_status,Probability,0.5650404691696167
+Q0508,Does placing a preorder immediately debit the card?,payments,,payments-22,test,payments,Probability,0.7291948795318604
+Q0509,Quick question. does placing a preorder immediately debit the card?,payments,,payments-22,test,payments,Probability,0.632612943649292
+Q0510,When do yuo actually charge a preorder? Could you walk me through it?,payments,,payments-22,test,order_status,Probability,0.3838787078857422
+Q0511,Why was a small amount reserved on my card?,payments,,payments-23,test,payments,Probability,0.4331689476966858
+Q0512,I noticed a tiny verification charge.,payments,,payments-23,test,payments,Probability,0.42857614159584045
+Q0513,Is the test authorisation a real payment?,payments,,payments-23,test,payments,Probability,0.9684553146362305
+Q0514,Sorry if I missed it. why was a small amount reserved on my card?,payments,,payments-23,test,payments,Probability,0.31248581409454346
+Q0515,I noticed a tiny verification charge. Just trying to understand.,payments,,payments-23,test,payments,Probability,0.4353886544704437
+Q0566,I pressed pay and closed the tab. Was I billed?,payments,,payments-34,test,payments,Probability,0.6731723546981812
+Q0567,How can I tell if that last payment succeeded?,payments,,payments-34,test,payments,Probability,0.7931293845176697
+Q0568,Did my card get charged before I left checkout?,payments,,payments-34,test,payments,Probability,0.8625403642654419
+Q0569,Quick question. did my card get charged before i left checkout?,payments,,payments-34,test,payments,Probability,0.7835230827331543
+Q0570,I pressed pay and closed the tab. Was I billed? Can someone help me out?,payments,,payments-34,test,payments,Probability,0.6392480731010437
+Q0601,What are the dimensions of this stand?,product_information,,product-01,test,product_information,Probability,0.9314480423927307
+Q0602,How much desk space does the product need?,product_information,,product-01,test,product_information,Probability,0.90013188123703
+Q0603,Can you give me the width and height?,product_information,,product-01,test,product_information,Probability,0.2840575873851776
+Q0604,"Before I go, what are the dimensions of this stand?",product_information,,product-01,test,product_information,Probability,0.8983821272850037
+Q0605,How much desk space does the product need? Thanks for your time.,product_information,,product-01,test,product_information,Probability,0.8014979362487793
+Q0616,What colours does the cover come in?,product_information,,product-04,test,product_information,Probability,0.8907353281974792
+Q0617,Are there colour options for the case?,product_information,,product-04,test,product_information,Probability,0.7034252285957336
+Q0618,Is this model available in blue?,product_information,,product-04,test,product_information,Probability,0.9439975023269653
+Q0619,One more thing. what colours does the cover come in?,product_information,,product-04,test,product_information,Probability,0.801629900932312
+Q0620,Are there colour options for the case? I couldn't find the answer.,product_information,,product-04,test,product_information,Probability,0.4949687719345093
+Q0621,How heavy is the travel adapter?,product_information,,product-05,test,product_information,Probability,0.9025535583496094
+Q0622,What's the product weight without packaging?,product_information,,product-05,test,product_information,Probability,0.9077167510986328
+Q0623,Will this add much weight to my bag?,product_information,,product-05,test,order_status,Probability,0.3927878439426422
+Q0624,Quick question. what's the product weight without packaging?,product_information,,product-05,test,product_information,Probability,0.8491125702857971
+Q0625,Will this add much weight to my bag? Could you walk me through it?,product_information,,product-05,test,order_status,Probability,0.36570775508880615
+Q0666,Is accidental damage covered by warranty?,product_information,Accidental damage and normal wear are excluded.,product-14,test,product_information,Probability,0.8046874403953552
+Q0667,Would the guarantee cover a drop?,product_information,Accidental damage and normal wear are excluded.,product-14,test,product_information,Probability,0.6914985179901123
+Q0668,What does the warranty exclude?,product_information,Accidental damage and normal wear are excluded.,product-14,test,product_information,Probability,0.9928258657455444
+Q0669,Could you help? would the guarantee cover a drop?,product_information,Accidental damage and normal wear are excluded.,product-14,test,product_information,Probability,0.6292580962181091
+Q0670,What does the warranty exclude? I couldn't find the answer.,product_information,Accidental damage and normal wear are excluded.,product-14,test,product_information,Probability,0.9290591478347778
+Q0676,Can this charger handle both voltages?,product_information,,product-16,test,product_information,Probability,0.5710214972496033
+Q0677,What input voltage range is supported?,product_information,,product-16,test,product_information,Probability,0.6096664667129517
+Q0678,Is the adapter rated for international power supplies?,product_information,,product-16,test,product_information,Probability,0.9153064489364624
+Q0679,One more thing. can this charger handle both voltages?,product_information,,product-16,test,product_information,Probability,0.4624493718147278
+Q0680,What input voltage range is supported? Just trying to understand.,product_information,,product-16,test,product_information,Probability,0.46864554286003113
+Q0701,Does the headset have a microphone?,product_information,,product-21,test,product_information,Probability,0.8670170307159424
+Q0702,Can that set of headphones pick up my voice?,product_information,,product-21,test,product_information,Probability,0.23128175735473633
+Q0703,Is a mic built into this model?,product_information,,product-21,test,product_information,Probability,0.8732004761695862
+Q0704,NOT SURE WHO TO ASK. IS A MIC BUILT INTO THIS MODEL?,product_information,,product-21,test,product_information,Probability,0.6659270524978638
+Q0705,Does the headset have a microphone? Thanks for your time.,product_information,,product-21,test,product_information,Probability,0.6364023685455322
+Q0816,My reset link has expired.,account_support,,account-04,test,account_support,Probability,0.46684688329696655
+Q0817,The password recovery email is too old.,account_support,,account-04,test,account_support,Probability,0.802772045135498
+Q0818,Can I get another link to reset my password?,account_support,,account-04,test,account_support,Probability,0.9143417477607727
+Q0819,Not sure who to ask. the password recovery email is too old.,account_support,,account-04,test,account_support,Probability,0.7504682540893555
+Q0820,Can I get another link to reset my password? Thanks for your time.,account_support,,account-04,test,account_support,Probability,0.8260883092880249
+Q0826,Is my account locked after too many attempts?,account_support,,account-06,test,account_support,Probability,0.8075666427612305
+Q0827,I guessed my password wrong and can't sign in now.,account_support,,account-06,test,account_support,Probability,0.9293397665023804
+Q0828,How long will the login lock last?,account_support,,account-06,test,product_information,Probability,0.37173643708229065
+Q0829,I'm new here. is my account locked after too many attempts?,account_support,,account-06,test,account_support,Probability,0.7893486022949219
+Q0830,I guessed my password wrong and can't sign in now. A quick answer would help.,account_support,,account-06,test,account_support,Probability,0.8599866032600403
+Q0881,How do I download my account data?,account_support,,account-17,test,account_support,Probability,0.8947986960411072
+Q0882,Can I get a copy of the information in my profile?,account_support,,account-17,test,account_support,Probability,0.8591060638427734
+Q0883,Where do I request my account records?,account_support,,account-17,test,account_support,Probability,0.9262037873268127
+Q0884,"Hi there, where do I request my account records?",account_support,,account-17,test,account_support,Probability,0.9099388718605042
+Q0885,How do I download my account data? I couldn't find the anser.,account_support,,account-17,test,account_support,Probability,0.7497236132621765
+Q0896,Can I change my password while signed in?,account_support,,account-20,test,account_support,Probability,0.9570700526237488
+Q0897,I know my current password but want a different one.,account_support,,account-20,test,account_support,Probability,0.47701048851013184
+Q0898,Which account setting updates my password?,account_support,,account-20,test,account_support,Probability,0.9953029155731201
+Q0899,"Before I go, which account setting updates my password?",account_support,,account-20,test,account_support,Probability,0.9799312949180603
+Q0900,Can I change my password while signed in? Can someone help me out?,account_support,,account-20,test,account_support,Probability,0.9326695203781128
+Q0971,Can I disable account notifications?,account_support,,account-35,test,account_support,Probability,0.9866114854812622
+Q0972,I'd like to adjust the alerts sent by my profile.,account_support,,account-35,test,account_support,Probability,0.8649556636810303
+Q0973,Where do I change my notification preferences?,account_support,,account-35,test,account_support,Probability,0.7079198360443115
+Q0974,One more thing. where do I change my notification preferences?,account_support,,account-35,test,account_support,Probability,0.5309221744537354
+Q0975,Can I disable account notifications? I'd appreciate a hand.,account_support,,account-35,test,account_support,Probability,0.9204159379005432
+Q0991,How can I tell whether my email is verified?,account_support,,account-39,test,account_support,Probability,0.612542986869812
+Q0992,Is verification complete on my profile?,account_support,,account-39,test,account_support,Probability,0.9121336936950684
+Q0993,Where does the account show confirmation status?,account_support,,account-39,test,account_support,Probability,0.5498716235160828
+Q0994,I'VE CHECKED THE HELP MENU. HOW CAN I TELL WHETHER MY EMAIL IS VERIFIED?,account_support,,account-39,test,account_support,Probability,0.42641040682792664
+Q0995,Is verification complete on my profile? Just trying to understand.,account_support,,account-39,test,account_support,Probability,0.8124136328697205
+Q1001,The checkout page is completely blank.,technical_support,Refresh the page and try a private browser window.,technical-01,test,technical_support,Probability,0.5868512392044067
+Q1002,I get a white screen when opening checkout.,technical_support,Refresh the page and try a private browser window.,technical-01,test,technical_support,Probability,0.7540109753608704
+Q1003,Nothing loads on the payment page in my browser.,technical_support,Refresh the page and try a private browser window.,technical-01,test,technical_support,Probability,0.8826107382774353
+Q1004,I'm new here. nothing loads on the payment page in my browser.,technical_support,Refresh the page and try a private browser window.,technical-01,test,technical_support,Probability,0.7735154628753662
+Q1005,The checkout page is completely blank. Could you walk me through it?,technical_support,Refresh the page and try a private browser window.,technical-01,test,technical_support,Probability,0.444004625082016
+Q1066,The PDF receipt won't open in my browser.,technical_support,,technical-14,test,technical_support,Probability,0.8349489569664001
+Q1067,The download opens a blank PDF tab.,technical_support,,technical-14,test,payments,Probability,0.4077048897743225
+Q1068,How do I fix a receipt file that won't display?,technical_support,,technical-14,test,technical_support,Probability,0.6765960454940796
+Q1069,"Hey, the PDF receipt won't open in my browser.",technical_support,,technical-14,test,technical_support,Probability,0.8292168974876404
+Q1070,The download opens a blank PDF tab. I'm not sure what to do next.,technical_support,,technical-14,test,payments,Probability,0.43182408809661865
+Q1071,The password box won't let me type.,technical_support,,technical-15,test,technical_support,Probability,0.4483932852745056
+Q1072,My keyboard doesn't appear in the login field.,technical_support,,technical-15,test,technical_support,Probability,0.46317875385284424
+Q1073,The login form is frozen before I can enter anything.,technical_support,,technical-15,test,technical_support,Probability,0.5139680504798889
+Q1074,"Before I go, my keyboard doesn't appear in the login field.",technical_support,,technical-15,test,technical_support,Probability,0.49594569206237793
+Q1075,The login form is frozen before I can enter anything. Anyone else had this happen?,technical_support,,technical-15,test,technical_support,Probability,0.39493027329444885
+Q1106,The notification toggle won't stay switched on.,technical_support,,technical-22,test,technical_support,Probability,0.6523298025131226
+Q1107,I save the setting but the switch jumps back.,technical_support,,technical-22,test,refunds,Probability,0.43809083104133606
+Q1108,Is there a bug with the app settings button?,technical_support,,technical-22,test,technical_support,Probability,0.8283501863479614
+Q1109,I've checked the help menu. is there a bug with the app settings button?,technical_support,,technical-22,test,technical_support,Probability,0.6106658577919006
+Q1110,The notification toggle won't stay switched on. Just trying to understnad.,technical_support,,technical-22,test,technical_support,Probability,0.5863961577415466
+Q1181,The support chat field sends an empty message.,technical_support,,technical-37,test,technical_support,Probability,0.8089063763618469
+Q1182,Typed text vanishes when I press send.,technical_support,,technical-37,test,technical_support,Probability,0.5453712940216064
+Q1183,The chat input clears itself before submitting.,technical_support,,technical-37,test,technical_support,Probability,0.7077915668487549
+Q1184,I'm new here. the chat input clears itself before submitting.,technical_support,,technical-37,test,technical_support,Probability,0.5750388503074646
+Q1185,The support chat field sends an empty message. Thnaks for yuor time.,technical_support,,technical-37,test,technical_support,Probability,0.762177586555481
+Q1196,I found a reproducible display bug. Where do I report it?,technical_support,,technical-40,test,technical_support,Probability,0.45150700211524963
+Q1197,How do I share the steps for a website glitch?,technical_support,,technical-40,test,technical_support,Probability,0.30619966983795166
+Q1198,Can I send diagnostics for a broken page?,technical_support,,technical-40,test,technical_support,Probability,0.42794811725616455
+Q1199,Could you help? can i send diagnostics for a broken page?,technical_support,,technical-40,test,refunds,Probability,0.30903637409210205
+Q1200,I found a reproducible display bug. Where do I report it? I couldn't find the answer.,technical_support,,technical-40,test,technical_support,Probability,0.48364394903182983

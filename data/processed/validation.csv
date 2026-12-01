@@ -1,0 +1,181 @@
+query_id,user_query,intent,expected_response,group_id,split
+Q0101,Is collection ready at the pickup point?,order_status,,orders-21,validation
+Q0102,Did my order make it to the locker yet?,order_status,,orders-21,validation
+Q0103,Has the collection shop received my package?,order_status,,orders-21,validation
+Q0104,SORRY IF I MISSED IT. HAS THE COLLECTION SHOP RECEIVED MY PACKAGE?,order_status,,orders-21,validation
+Q0105,Is collection ready at the pickup point? Any advice?,order_status,,orders-21,validation
+Q0131,Can I follow the order without signing in?,order_status,,orders-27,validation
+Q0132,I checked out as a guest. How do I track it?,order_status,,orders-27,validation
+Q0133,Where do guests see delivery progress?,order_status,,orders-27,validation
+Q0134,"Hey, where do guests see delivery progress?",order_status,,orders-27,validation
+Q0135,Can I follow the order without signing in? Just trying to understnad.,order_status,,orders-27,validation
+Q0156,Can a neighbour collect the order for me?,order_status,,orders-32,validation
+Q0157,Could someone else accept the delivery today?,order_status,,orders-32,validation
+Q0158,Who is allowed to take the parcel at the door?,order_status,,orders-32,validation
+Q0159,Quick question. could someone else accept the delivery today?,order_status,,orders-32,validation
+Q0160,Who is allowed to take the parcel at the door? Thnaks for yuor time.,order_status,,orders-32,validation
+Q0166,Did the warehouse send the wrong quantity?,order_status,,orders-34,validation
+Q0167,One unit is missing from the delivered box.,order_status,,orders-34,validation
+Q0168,My packing slip lists more items than arrived.,order_status,,orders-34,validation
+Q0169,I'm a bit stuck. did the warehouse send the wrong quantity?,order_status,,orders-34,validation
+Q0170,One unit is missing from the delivered box. A quick answer would help.,order_status,,orders-34,validation
+Q0186,What does out for delivery mean today?,order_status,,orders-38,validation
+Q0187,Is the package on the driver's van now?,order_status,,orders-38,validation
+Q0188,The status changed to final delivery. Is it near?,order_status,,orders-38,validation
+Q0189,I'm new here. is the package on the driver's van now?,order_status,,orders-38,validation
+Q0190,The status changed to final delivery. Is it near? Can someone help me out?,order_status,,orders-38,validation
+Q0196,Where in purchase history can I see older shipments?,order_status,,orders-40,validation
+Q0197,I want the delivery status of last month's order.,order_status,,orders-40,validation
+Q0198,Can I look up the shipping record for an earlier purchase?,order_status,,orders-40,validation
+Q0199,"Before I go, where in purchase history can i see older shipments?",order_status,,orders-40,validation
+Q0200,I want the delivery status of last month's order. Anyone else had this happen?,order_status,,orders-40,validation
+Q0211,How many days do I have to return this?,refunds,You can request a return within 30 calendar days of delivery.,refunds-03,validation
+Q0212,Is there a deadline for sending a purchase back?,refunds,You can request a return within 30 calendar days of delivery.,refunds-03,validation
+Q0213,When does my return window close?,refunds,You can request a return within 30 calendar days of delivery.,refunds-03,validation
+Q0214,QUICK QUESTION. HOW MANY DAYS DO I HAVE TO RETURN THIS?,refunds,You can request a return within 30 calendar days of delivery.,refunds-03,validation
+Q0215,Is there a deadline for sending a purchase back? Anyone else had this happen?,refunds,You can request a return within 30 calendar days of delivery.,refunds-03,validation
+Q0271,The product arrived broken. I'd like a refund.,refunds,,refunds-15,validation
+Q0272,Can I send this cracked item back for my money?,refunds,,refunds-15,validation
+Q0273,It was damaged on delivery and I want to return it.,refunds,,refunds-15,validation
+Q0274,Quick question. the product arrived broken. I'd like a refund.,refunds,,refunds-15,validation
+Q0275,Can I send this cracked item back for my money? Thanks for your time.,refunds,,refunds-15,validation
+Q0301,Will the delivery fee be refunded too?,refunds,,refunds-21,validation
+Q0302,Do I get the original shipping cost back?,refunds,,refunds-21,validation
+Q0303,Is first delivery included in the money returned?,refunds,,refunds-21,validation
+Q0304,I'M NEW HERE. WILL THE DELIVERY FEE BE REFUNDED TOO?,refunds,,refunds-21,validation
+Q0305,Do I get the original shipping cost back? Can someone help me out?,refunds,,refunds-21,validation
+Q0306,Can I change the pickup time for a return?,refunds,,refunds-22,validation
+Q0307,I missed the collection for the item I'm sending back.,refunds,,refunds-22,validation
+Q0308,How can I move my return collection to another day?,refunds,,refunds-22,validation
+Q0309,"Hey, i missed the collection for the item i'm sending back.",refunds,,refunds-22,validation
+Q0310,How can I move my return collection to another day? I'm not sure what to do next.,refunds,,refunds-22,validation
+Q0336,Can discounted stock be returned?,refunds,,refunds-28,validation
+Q0337,Is a sale purchase eligible for a refund?,refunds,,refunds-28,validation
+Q0338,I bought this on clearance. May I send it back?,refunds,,refunds-28,validation
+Q0339,Sorry if I missed it. is a sale purchase eligible for a refund?,refunds,,refunds-28,validation
+Q0340,I bought this on clearance. May I send it back? I couldn't find the answer.,refunds,,refunds-28,validation
+Q0356,Can I try the product and still send it back?,refunds,,refunds-32,validation
+Q0357,Is a lightly used item eligible for return?,refunds,,refunds-32,validation
+Q0358,How unused does the return have to be?,refunds,,refunds-32,validation
+Q0359,"Hi there, how unused does the return have to be?",refunds,,refunds-32,validation
+Q0360,Can I try the product and still send it back? I'm not sure what to do next.,refunds,,refunds-32,validation
+Q0401,My bank card was declined at checkout.,payments,,payments-01,validation
+Q0402,Why did you refuse my payment?,payments,,payments-01,validation
+Q0403,I can't get this debit transaction approved.,payments,,payments-01,validation
+Q0404,I've checked the help menu. i can't get this debit transaction approved.,payments,,payments-01,validation
+Q0405,My bank card was declined at checkout. I couldn't find the answer.,payments,,payments-01,validation
+Q0426,How do I apply store credit at checkout?,payments,,payments-06,validation
+Q0427,I have shop credit. How do I spend it?,payments,,payments-06,validation
+Q0428,Where can I use the balance from my voucher?,payments,,payments-06,validation
+Q0429,"Before I go, i have shop credit. How do I spend it?",payments,,payments-06,validation
+Q0430,Where can I use the balance from my voucher? Anyone else had this happen?,payments,,payments-06,validation
+Q0536,Do you accept cards issued overseas?,payments,,payments-28,validation
+Q0537,Can I pay with a foreign bank card?,payments,,payments-28,validation
+Q0538,My card is from another country. Can I use it?,payments,,payments-28,validation
+Q0539,I'm new here. my card is from another country. can i use it?,payments,,payments-28,validation
+Q0540,Do you accept cards issued overseas? Thanks for your time.,payments,,payments-28,validation
+Q0541,My gift card number won't redeem.,payments,,payments-29,validation
+Q0542,Why is checkout rejecting my gift voucher?,payments,,payments-29,validation
+Q0543,The payment screen won't accept my gift code.,payments,,payments-29,validation
+Q0544,"Hey, my gift card number won't redeem.",payments,,payments-29,validation
+Q0545,Why is checkout rejecting my gift voucher? I'd appreciate a hand.,payments,,payments-29,validation
+Q0556,Why hasn't my bank released the authorisation?,payments,,payments-32,validation
+Q0557,When will a pending card hold disappear?,payments,,payments-32,validation
+Q0558,My unsuccessful payment still has funds reserved.,payments,,payments-32,validation
+Q0559,Just checking. why hasn't my bank released the authorisation?,payments,,payments-32,validation
+Q0560,When will a pending card hold disappear? Could yuo walk me through it?,payments,,payments-32,validation
+Q0591,The payment amount exceeds my card limit.,payments,,payments-39,validation
+Q0592,Can a transaction fail because of a spending cap?,payments,,payments-39,validation
+Q0593,My bank says the purchase is over the daily limit.,payments,,payments-39,validation
+Q0594,"HI THERE, CAN A TRANSACTION FAIL BECAUSE OF A SPENDING CAP?",payments,,payments-39,validation
+Q0595,My bank says the purchase is over the daily limit. I'd appreciate a hand.,payments,,payments-39,validation
+Q0641,Is the keyboard water resistant?,product_information,,product-09,validation
+Q0642,Would the product tolerate a small splash?,product_information,,product-09,validation
+Q0643,Does the spec list a water resistance rating?,product_information,,product-09,validation
+Q0644,Not sure who to ask. does the spec list a water resistance rating?,product_information,,product-09,validation
+Q0645,Is the keyboard water resistant? Anyone else had this happen?,product_information,,product-09,validation
+Q0706,What is the maximum load for the stand?,product_information,,product-22,validation
+Q0707,How much weight can the holder support?,product_information,,product-22,validation
+Q0708,Is a heavy laptop suitable for this mount?,product_information,,product-22,validation
+Q0709,"Hi there, what is the maximum load for the stand?",product_information,,product-22,validation
+Q0710,How much weight can the holder support? I'd appreciate a hand.,product_information,,product-22,validation
+Q0716,Is this a refurbished or a new item?,product_information,,product-24,validation
+Q0717,Has this particular product been used before?,product_information,,product-24,validation
+Q0718,What condition is the stock sold in?,product_information,,product-24,validation
+Q0719,"Hey, what condition is the stock sold in?",product_information,,product-24,validation
+Q0720,Is this a refurbished or a new item? I couldn't find the answer.,product_information,,product-24,validation
+Q0721,Does the lamp offer adjustable brightness?,product_information,,product-25,validation
+Q0722,How many light settings are on this model?,product_information,,product-25,validation
+Q0723,Can I dim this desk light?,product_information,,product-25,validation
+Q0724,"Before I go, does the lamp offer adjustable brightness?",product_information,,product-25,validation
+Q0725,How many light settings are on this model? Could you walk me through it?,product_information,,product-25,validation
+Q0741,Are there latex parts in the grip?,product_information,,product-29,validation
+Q0742,I need the materials list for the handle.,product_information,,product-29,validation
+Q0743,Does the rubber on this item contain latex?,product_information,,product-29,validation
+Q0744,Quick question. i need the materials list for the handle.,product_information,,product-29,validation
+Q0745,Does the rubber on this item contain latex? Anyone else had this happen?,product_information,,product-29,validation
+Q0776,Does it remember the last setting?,product_information,,product-36,validation
+Q0777,Is onboard memory part of this product?,product_information,,product-36,validation
+Q0778,Will the lamp retain its brightness preference?,product_information,,product-36,validation
+Q0779,"Hey, will the lamp retain its brightness preference?",product_information,,product-36,validation
+Q0780,Does it remember the last setting? Just trying to understand.,product_information,,product-36,validation
+Q0811,I'd like to close my account.,account_support,,account-03,validation
+Q0812,How do I delete my profile permanently?,account_support,,account-03,validation
+Q0813,Please explain the account closure process.,account_support,,account-03,validation
+Q0814,I'VE CHECKED THE HELP MENU. I'D LIKE TO CLOSE MY ACCOUNT.,account_support,,account-03,validation
+Q0815,How do I delete my profile permanently? Any advice?,account_support,,account-03,validation
+Q0911,I can't find the account settings menu.,account_support,,account-23,validation
+Q0912,Where on the site is my profile page?,account_support,,account-23,validation
+Q0913,How do I open my personal account details?,account_support,,account-23,validation
+Q0914,One more thing. how do I open my personal account details?,account_support,,account-23,validation
+Q0915,I can't find the account settings menu. Any advice?,account_support,,account-23,validation
+Q0916,Can I use one email for two profiles?,account_support,,account-24,validation
+Q0917,Does each account need its own email address?,account_support,,account-24,validation
+Q0918,I'm registering another profile with the same inbox.,account_support,,account-24,validation
+Q0919,Quick question. can I use one email for two profiles?,account_support,,account-24,validation
+Q0920,Does each account need its own email address? Thanks for your time.,account_support,,account-24,validation
+Q0926,Can I switch the language saved on my profile?,account_support,,account-26,validation
+Q0927,Where is the account language preference?,account_support,,account-26,validation
+Q0928,My account defaults to the wrong language.,account_support,,account-26,validation
+Q0929,I'm a bit stuck. my account defaults to the wrong language.,account_support,,account-26,validation
+Q0930,Can I switch the language saved on my profile? A quick answer would help.,account_support,,account-26,validation
+Q0961,Can I make a business profile?,account_support,,account-33,validation
+Q0962,Where do I register an account for my company?,account_support,,account-33,validation
+Q0963,I'd like a separate work login.,account_support,,account-33,validation
+Q0964,Could you help? can I make a business profile?,account_support,,account-33,validation
+Q0965,Where do I register an account for my company? Any advice?,account_support,,account-33,validation
+Q0986,I want to switch to another account on this browser.,account_support,,account-38,validation
+Q0987,Where do I log out before signing in as someone else?,account_support,,account-38,validation
+Q0988,How do I change users on a shared device?,account_support,,account-38,validation
+Q0989,I'm a bit stuck. how do I change users on a shared device?,account_support,,account-38,validation
+Q0990,I want to switch to another account on this browser. Could you walk me through it?,account_support,,account-38,validation
+Q1036,My shopping basket keeps emptying itself.,technical_support,,technical-08,validation
+Q1037,Items disappear when I refresh the cart.,technical_support,,technical-08,validation
+Q1038,The site forgets everything I put in my basket.,technical_support,,technical-08,validation
+Q1039,Sorry if I missed it. my shopping basket keeps emptying itself.,technical_support,,technical-08,validation
+Q1040,Items disappear when I refresh the cart. I'd appreciate a hand.,technical_support,,technical-08,validation
+Q1046,A loading spinner never goes away.,technical_support,,technical-10,validation
+Q1047,Why is the screen stuck on loading?,technical_support,,technical-10,validation
+Q1048,The page keeps spinning without opening.,technical_support,,technical-10,validation
+Q1049,I've checked the help menu. the page keeps spinning without opening.,technical_support,,technical-10,validation
+Q1050,A loading spinner never goes away. I couldn't find the answer.,technical_support,,technical-10,validation
+Q1091,The order tracker gives me a 404 page.,technical_support,,technical-19,validation
+Q1092,My tracking button opens a broken web page.,technical_support,,technical-19,validation
+Q1093,The tracking URL leads to a page-not-found error.,technical_support,,technical-19,validation
+Q1094,Quick question. the tracking url leads to a page-not-found error.,technical_support,,technical-19,validation
+Q1095,The order tracker gives me a 404 page. A quick answer would help.,technical_support,,technical-19,validation
+Q1151,The checkout layout is broken after zooming.,technical_support,,technical-31,validation
+Q1152,At larger browser zoom I lose the submit button.,technical_support,,technical-31,validation
+Q1153,Text overlaps the payment fields when magnified.,technical_support,,technical-31,validation
+Q1154,Quick question. text overlaps the payment fields when magnified.,technical_support,,technical-31,validation
+Q1155,The checkout layout is broken after zooming. Could you walk me through it?,technical_support,,technical-31,validation
+Q1166,The menu won't expand with a keyboard.,technical_support,,technical-34,validation
+Q1167,Tab works until the navigation menu gets stuck.,technical_support,,technical-34,validation
+Q1168,I can't open the help menu using Enter.,technical_support,,technical-34,validation
+Q1169,I've checked the help menu. i can't open the help menu using enter.,technical_support,,technical-34,validation
+Q1170,The menu won't expand with a keyboard. I'm not sure what to do next.,technical_support,,technical-34,validation
+Q1171,A popup covers the checkout button.,technical_support,,technical-35,validation
+Q1172,I can't dismiss the overlay on the payment screen.,technical_support,,technical-35,validation
+Q1173,The close icon on the modal doesn't work.,technical_support,,technical-35,validation
+Q1174,Not sure who to ask. a popup covers the checkout button.,technical_support,,technical-35,validation
+Q1175,I can't dismiss the overlay on the payment screen. Anyone else had this happen?,technical_support,,technical-35,validation

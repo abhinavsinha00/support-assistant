@@ -1,0 +1,39 @@
+{
+  "test_rows": 180,
+  "classification": {
+    "accuracy": 0.8666666666666667,
+    "macro_precision": 0.8729332010582009,
+    "macro_recall": 0.8666666666666668,
+    "macro_f1": 0.8666060556123588
+  },
+  "model_bytes": 165013,
+  "retrieval": {
+    "questions": 20,
+    "answerable": 15,
+    "unknown": 5,
+    "top1": 0.9333333333333333,
+    "top3": 1.0,
+    "grounded_success": 0.8,
+    "citations_issued": 12,
+    "citations_correct": 12,
+    "citation_accuracy": 1.0,
+    "unknown_rejection": 1.0,
+    "answerability_accuracy": 0.85,
+    "overall_success": 0.85
+  },
+  "timing": {
+    "model_load_ms": 66.99000019580126,
+    "document_index_ms": 55.74380001053214,
+    "warm_queries": 20,
+    "mean_ms": 3.4285300178453326,
+    "median_ms": 3.1714499928057194,
+    "max_ms": 5.912800086662173
+  },
+  "environment": {
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "logical_cpus": 16,
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "numerical_threads": 1
+  }
+}

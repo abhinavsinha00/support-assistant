@@ -1,0 +1,37 @@
+split,group_id,intent,user_query,baseline,augmented
+validation,audit-validation-payments-1,payments,My statement describes the purchase as a foreign transaction. Was it settled abroad?,payments,payments
+validation,audit-validation-payments-2,payments,Is a temporary one-use card valid for buying something here?,payments,payments
+validation,audit-validation-payments-3,payments,Can the accounts department issue a numbered invoice for our audit?,payments,payments
+validation,audit-validation-payments-4,payments,I see a debit from Northline even though my lender blocked the sale.,payments,payments
+validation,audit-validation-payments-5,payments,Can the card issuer reserve a different amount from the final bill?,payments,payments
+validation,audit-validation-payments-6,payments,Will you accept a payment denominated in euros?,payments,payments
+validation,audit-validation-order_status-1,order_status,Has the carrier handed my box over to the local postal service yet?,order_status,order_status
+validation,audit-validation-order_status-2,order_status,The dispatch notice says three cartons. Has the third left too?,order_status,order_status
+validation,audit-validation-order_status-3,order_status,My parcel turned up at a locker across town. Can it be moved?,order_status,order_status
+validation,audit-validation-order_status-4,order_status,Our reception desk was shut during the delivery round. What happens now?,order_status,order_status
+validation,audit-validation-order_status-5,order_status,The driver's arrival slot is over. Is the van still coming?,order_status,order_status
+validation,audit-validation-order_status-6,order_status,I am away next fortnight. Can the warehouse hold the shipment?,order_status,order_status
+validation,audit-validation-refunds-1,refunds,The money for a returned kettle came back minus a deduction. What was taken off?,refunds,refunds
+validation,audit-validation-refunds-2,refunds,Does putting the protective film back on make this eligible to send back?,refunds,refunds
+validation,audit-validation-refunds-3,refunds,The post office won't scan my return barcode. Can I get another?,refunds,refunds
+validation,audit-validation-refunds-4,refunds,My exchange request lists a smaller size than I meant to ask for.,refunds,refunds
+validation,audit-validation-refunds-5,refunds,Does the free accessory have to go back with the main item?,refunds,refunds
+validation,audit-validation-refunds-6,refunds,The return was refused because the serial number was unreadable. Can I appeal?,refunds,refunds
+validation,audit-validation-product_information-1,product_information,Can two of the lamps be connected to one wall plug?,product_information,product_information
+validation,audit-validation-product_information-2,product_information,Does this mouse have silent switches?,product_information,product_information
+validation,audit-validation-product_information-3,product_information,How wide is the gap between the feet of the base?,product_information,product_information
+validation,audit-validation-product_information-4,product_information,Will that sleeve fit a device with a thick protective shell?,product_information,product_information
+validation,audit-validation-product_information-5,product_information,Are the ear cushions sold individually?,product_information,product_information
+validation,audit-validation-product_information-6,product_information,Can I bend the lamp's neck without moving its base?,product_information,product_information
+validation,audit-validation-account_support-1,account_support,An old employee still has a trusted sign-in for our profile. How do I remove it?,account_support,account_support
+validation,audit-validation-account_support-2,account_support,I used a relay email to register and want to link a regular inbox.,account_support,account_support
+validation,audit-validation-account_support-3,account_support,Where can I adjust which alerts my shop account sends?,account_support,account_support
+validation,audit-validation-account_support-4,account_support,Can I get back into my profile after losing my second factor?,account_support,account_support
+validation,audit-validation-account_support-5,account_support,Why can't I choose the same username as my closed profile?,account_support,account_support
+validation,audit-validation-account_support-6,account_support,How do I correct a spelling mistake in my household account name?,account_support,account_support
+validation,audit-validation-technical_support-1,technical_support,VoiceOver never reaches the confirm button in the basket.,technical_support,technical_support
+validation,audit-validation-technical_support-2,technical_support,The product thumbnails turn into grey squares halfway down the page.,technical_support,technical_support
+validation,audit-validation-technical_support-3,technical_support,Nothing happens when I drag an image onto the help form.,technical_support,technical_support
+validation,audit-validation-technical_support-4,technical_support,The receipt preview renders upside down on my tablet.,payments,payments
+validation,audit-validation-technical_support-5,technical_support,The help panel keeps opening and closing as I type.,technical_support,technical_support
+validation,audit-validation-technical_support-6,technical_support,The mobile app hangs if I switch to another app and come back.,technical_support,technical_support

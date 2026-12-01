@@ -1,0 +1,11 @@
+{
+  "preprocess_sampled_peak_MiB": 177.72,
+  "train_sampled_peak_MiB": 198.71,
+  "tune_retrieval_sampled_peak_MiB": 165.47,
+  "physical_ram_GiB": 15.7,
+  "sample_interval_ms": 40,
+  "identical_split_files": 4,
+  "identical_validation_comparisons": true,
+  "identical_retrieval_settings": true,
+  "installed_direct_versions_match": true
+}
